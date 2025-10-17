@@ -1,0 +1,8 @@
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\bin\x64\Debug\CEMoveReload.dll
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\bin\x64\Debug\CEMoveReload.pdb
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\obj\x64\Debug\CEMoveReload.csproj.AssemblyReference.cache
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\obj\x64\Debug\CEMoveReload.csproj.CoreCompileInputs.cache
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\obj\x64\Debug\CEMoveReload.dll
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\obj\x64\Debug\CEMoveReload.pdb
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Assemblies\CEMoveReload.dll
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Assemblies\CEMoveReload.pdb

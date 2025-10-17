@@ -1,0 +1,21 @@
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\bin\Debug\Assemblies\CEMoveReload.dll
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\bin\Debug\Assemblies\CEMoveReload.pdb
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\obj\Debug\CEMoveReload.csproj.AssemblyReference.cache
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\obj\Debug\CEMoveReload.csproj.CoreCompileInputs.cache
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\obj\Debug\CEMoveReload.dll
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Source\obj\Debug\CEMoveReload.pdb
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Assemblies\CEMoveReload.dll
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-MoveWhileReloading\Assemblies\CEMoveReload.pdb
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-ReloadWhileMoving\Assemblies\CEMoveReload.dll
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-ReloadWhileMoving\Assemblies\CEMoveReload.pdb
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-ReloadWhileMoving\Source\obj\Debug\CEMoveReload.csproj.AssemblyReference.cache
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-ReloadWhileMoving\Source\obj\Debug\CEMoveReload.csproj.CoreCompileInputs.cache
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-ReloadWhileMoving\Source\obj\Debug\CEMoveReload.dll
+D:\Game\Steam\steamapps\common\RimWorld\Mods\CE-ReloadWhileMoving\Source\obj\Debug\CEMoveReload.pdb
+D:\Quick Access\Games\RimWorld\Mods\Move while reloading - CE\Assemblies\CEMoveReload.dll
+D:\Quick Access\Games\RimWorld\Mods\Move while reloading - CE\Assemblies\CEMoveReload.pdb
+D:\Quick Access\Games\RimWorld\Mods\Move while reloading - CE\Source\obj\Debug\CEMoveReload.csproj.AssemblyReference.cache
+D:\Quick Access\Games\RimWorld\Mods\Move while reloading - CE\Source\obj\Debug\CEMoveReload.csproj.CoreCompileInputs.cache
+D:\Quick Access\Games\RimWorld\Mods\Move while reloading - CE\Source\obj\Debug\CEMoveRe.C36A09D3.Up2Date
+D:\Quick Access\Games\RimWorld\Mods\Move while reloading - CE\Source\obj\Debug\CEMoveReload.dll
+D:\Quick Access\Games\RimWorld\Mods\Move while reloading - CE\Source\obj\Debug\CEMoveReload.pdb

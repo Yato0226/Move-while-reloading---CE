@@ -1,0 +1,8 @@
+# Ignore Visual Studio temporary files.
+Source/.vs/
+*.suo
+*.user
+*.pdb.meta
+
+# Ignore build output.
+# Ignore downloaded packages.
