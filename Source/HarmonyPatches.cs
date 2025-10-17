@@ -17,7 +17,7 @@ namespace CEMoveReload
     {
         static MethodInfo method_cleanupCurrentJob = typeof(Pawn_JobTracker).GetMethod("CleanupCurrentJob", BindingFlags.Instance | BindingFlags.NonPublic);
 
-        static MethodInfo method_canPawnTakeOpportunisticJob = typeof(Pawn_JobTracker).GetMethod("CanPawnTakeOpportunisticJob", BindingFlags.Instance | BindingFlags.NonPublic);
+        static MethodInfo method_canPawnTakeOpportunisticJob = typeof(Pawn_JobTracker).GetMethod("CanPawnTakeOpportunisticJob", BindingFlags.Static | BindingFlags.NonPublic);
 
         static MethodInfo method_tryFindAndStartJob = typeof(Pawn_JobTracker).GetMethod("TryFindAndStartJob", BindingFlags.Instance | BindingFlags.NonPublic);
 
@@ -27,7 +27,7 @@ namespace CEMoveReload
             harmony.Patch(AccessTools.Method(typeof(CombatExtended.JobDriver_Reload), "MakeNewToils"), null, new HarmonyMethod(typeof(HarmonyPatches).GetMethod("Postfix_MakeNewToils")));
             harmony.Patch(AccessTools.Method(typeof(Pawn), "TicksPerMove"), new HarmonyMethod(typeof(HarmonyPatches).GetMethod("Prefix_TicksPerMove")));
             harmony.Patch(AccessTools.Method(typeof(Pawn_PathFollower), "PatherArrived"),new HarmonyMethod(typeof(HarmonyPatches).GetMethod("Prefix_PatherArrived")));
-            harmony.Patch(AccessTools.Method(typeof(FloatMenuMakerMap), "PawnGotoAction"), new HarmonyMethod(typeof(HarmonyPatches).GetMethod("Prefix_PawnGotoAction")));
+            harmony.Patch(AccessTools.Method(typeof(FloatMenuOptionProvider_DraftedMove), "PawnGotoAction"), new HarmonyMethod(typeof(HarmonyPatches).GetMethod("Prefix_PawnGotoAction")));
             harmony.Patch(AccessTools.Method(typeof(Pawn_JobTracker), "EndCurrentJob"), new HarmonyMethod(typeof(HarmonyPatches).GetMethod("Prefix_EndCurrentJob")));
             harmony.Patch(AccessTools.Method(typeof(SuppressionUtility), "GetRunForCoverJob"), null, new HarmonyMethod(typeof(HarmonyPatches).GetMethod("Postfix_GetRunForCoverJob")));
             
